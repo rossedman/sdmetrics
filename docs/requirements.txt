@@ -3,5 +3,5 @@
 mkdocs==1.6.1
 mkdocs-material==9.8.2
 pymdown-extensions==12.3
-Pygments==2.21.0
+Pygments==2.21.1
 Markdown==3.11.4
